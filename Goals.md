@@ -1,4 +1,0 @@
-## First Stage
-
-
-## Further Stages

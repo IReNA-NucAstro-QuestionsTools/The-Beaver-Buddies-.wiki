@@ -58,7 +58,7 @@ $$
 In the figure below, the bottom panel shows the individual contributions of each $J$ to the astrophysical S-factor, while the top panel presents the total S-factor resulting from the sum of all partial waves. A good agreement with the experimental data can be clearly observed, particularly in the resonant regions
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2f521e19-2cbb-4bb8-9ac7-452bf57b0bc0" alt="S-factor" width="45%">
+  <img src="https://github.com/user-attachments/assets/2f521e19-2cbb-4bb8-9ac7-452bf57b0bc0" alt="S-factor" width="65%">
 </p>
 
 The next step was to include an additional state of $^{12}$C — specifically the excited $0^+$ state at 7.654 MeV — in the coupled-channel calculations. The goal was to investigate how the inclusion of inelastic excitations affects the fusion cross section and, consequently, the astrophysical S-factor. In other words, we aim to understand whether, and to what extent, the coupling to this inelastic state influences the fusion process.
@@ -70,6 +70,6 @@ Building upon the previous coupled-channel calculation, in which one inelastic s
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a7afc5c8-f248-4a2f-98c0-3832ce6dfb98" alt="S-factor State Comparison" width="45%">
+  <img src="https://github.com/user-attachments/assets/a7afc5c8-f248-4a2f-98c0-3832ce6dfb98" alt="S-factor State Comparison" width="65%">
 </p>
 

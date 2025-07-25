@@ -86,6 +86,10 @@ The next step was to repeat the procedure described earlier, this time aiming to
 
 The order of magnitude of the $N_i$ parameter used in this case was the same as in the previous analysis. The results obtained from the coupled-channel calculations are presented in the figure below
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/763e4bc3-49f2-443a-960c-40d4a480a03e" alt="S-factor 2" width="65%">
+</p>
+
 It is clear that the inclusion of the Hoyle state in the coupling scheme allows us to access additional resonances that were not present in the previous case and are in the experimental data. This highlights the significant role of inelastic channels in the fusion process. However, some fine-tuning of the parameters is still required in order to fully reproduce the detailed resonant structure observed in the experimental data, that is the reason we did not show the sum of the contributions.
 
 Our plan is to include additional inelastic channels, particularly higher-lying excited states, in order to investigate whether their coupling continues to influence the fusion cross section. The goal is to determine up to which excitation energy the inelastic couplings have a significant effect on the fusion process.

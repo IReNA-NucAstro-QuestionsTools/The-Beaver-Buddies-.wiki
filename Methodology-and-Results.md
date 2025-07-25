@@ -73,3 +73,20 @@ Building upon the previous coupled-channel calculation, in which one inelastic s
   <img src="https://github.com/user-attachments/assets/a7afc5c8-f248-4a2f-98c0-3832ce6dfb98" alt="S-factor State Comparison" width="65%">
 </p>
 
+The next step was to repeat the procedure described earlier, this time aiming to fit the resonant structures observed in the experimental astrophysical S-factor data. In this context, the normalization factors $N_R$ were once again varied for each value of $J$ in order to achieve the best agreement. The resulting $N_R$ values obtained for each partial wave are presented below
+
+| J | Best-fit $N_R$ | 
+|---|----------------|
+| 0 | 0.9688           |
+| 1 | 1.0809           |      
+| 2 | 0.9228           |      
+| 3 | 1.0687           |      
+| 4 | 0.9676           |      
+| 5 | 0.9720           |  
+
+The order of magnitude of the $N_i$ parameter used in this case was the same as in the previous analysis. The results obtained from the coupled-channel calculations are presented in the figure below
+
+It is clear that the inclusion of the Hoyle state in the coupling scheme allows us to access additional resonances that were not present in the previous case and are in the experimental data. This highlights the significant role of inelastic channels in the fusion process. However, some fine-tuning of the parameters is still required in order to fully reproduce the detailed resonant structure observed in the experimental data, that is the reason we did not show the sum of the contributions.
+
+Our plan is to include additional inelastic channels, particularly higher-lying excited states, in order to investigate whether their coupling continues to influence the fusion cross section. The goal is to determine up to which excitation energy the inelastic couplings have a significant effect on the fusion process.
+

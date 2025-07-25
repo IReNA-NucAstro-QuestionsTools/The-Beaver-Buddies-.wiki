@@ -8,7 +8,7 @@ $$
 
 Hence, we assume that the imaginary part of the potential is proportional to its real part. It is important to note that two free parameters are introduced in this approach: $N_R$ and $N_i$. The parameter $N_R$ scales the strength of the real (nuclear) part of the potential, while $N_i$ governs the strength of the imaginary part, which accounts for the absorption of flux from the elastic channel.
 
-The first stage of our analysis consists in investigating the phase shifts for the $^{12}\text{C}+\alpha$ reaction (considering only the first excited state of $^{12}C$), as they are directly related to the resonant behavior observed in the astrophysical S-factor. This connection can be understood through the following expression:
+The first stage of our analysis consists in investigating the phase shifts for the $^{12}C+\alpha$ reaction (considering only the first excited state of $^{12}C$), as they are directly related to the resonant behavior observed in the astrophysical S-factor. This connection can be understood through the following expression:
 
 $$
 \delta_J \approx arctan(\frac{\Gamma/2}{E_R-E})
